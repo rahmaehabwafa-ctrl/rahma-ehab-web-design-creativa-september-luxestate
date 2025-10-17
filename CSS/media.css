@@ -1,0 +1,251 @@
+@media screen and (max-width: 768px) {
+
+    .d-flex {
+        flex-direction: column;
+        align-items: center;
+        flex-wrap: nowrap;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    nav .container {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .links,
+    .links ul,
+    .bts-bar {
+        display: none;
+    }
+    
+    /* قواعد إظهار أيقونة Font Awesome */
+    .menu-icon {
+        display: block !important;
+        font-size: 28px; /* حجم مناسب للأيقونة */
+        color: #333; /* لون مناسب */
+        order: 3;
+        cursor: pointer;
+        margin-left: auto;
+    }
+
+    .hero-section {
+        background-size: cover;
+        height: auto;
+        padding-bottom: 200px;
+    }
+
+    .hero-content h1 {
+        width: 90%;
+        font-size: 35px;
+    }
+
+    .search-container {
+        flex-direction: column;
+        width: 90%;
+        margin-bottom: 20px;
+    }
+
+    .search-form {
+        width: 100%;
+        margin-bottom: 10px;
+        padding: 0;
+    }
+    
+    .input-group input {
+        width: 100%;
+        padding: 15px 15px 15px 35px;
+    }
+    
+    .btn-search {
+        width: 100%;
+        padding: 15px 0;
+    }
+    
+    .arrow-icon {
+        display: none;
+    }
+    
+    .contact-info {
+        width: 100%;
+        margin: 0;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .phone-box, .location-box {
+        margin-bottom: 10px;
+    }
+    
+    .left-card,
+    .right {
+        width: 100%;
+        padding: 5% 0;
+    }
+    
+    .left-card h5 {
+        font-size: 30px;
+    }
+
+    .right {
+        flex-direction: row; 
+        flex-wrap: wrap; 
+        justify-content: space-around;
+        gap: 10px;
+    }
+    .right .card {
+        width: 48%;
+        padding: 20px;
+    }
+
+    .card-build h5 {
+        width: 90%;
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .cards-container {
+        flex-direction: column; 
+        align-items: center;
+        gap: 20px;
+    }
+
+    .card-box {
+        width: 90%;
+    }
+    
+    .icons {
+        margin-left: 10px;
+    }
+
+    .more {
+        width: 100%;
+        text-align: center;
+        margin-left: 0;
+    }
+    .more button {
+        margin-left: 0;
+        width: 90%;
+        padding: 15px 0;
+    }
+
+    .contant {
+        width: 100%;
+        padding: 5% 0;
+        text-align: center;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .no-card {
+        width: 90%;
+        margin-bottom: 20px;
+        padding: 15px;
+    }
+    
+    .num-content img {
+        display: none;
+    }
+    .details-num {
+        padding-top: 0;
+        text-align: left;
+    }
+
+    .services-con {
+        padding: 5% 20px;
+    }
+
+    .title,
+    .left-img,
+    .text-right {
+        width: 100%;
+    }
+    
+    .left-img img {
+        height: 35vh;
+        margin-bottom: 20px;
+    }
+    
+    .title h5, .text-right h5 {
+        font-size: 30px;
+    }
+    
+    .agent .cards-container {
+        flex-direction: column; 
+        align-items: center;
+        gap: 20px;
+        padding-bottom: 20px;
+    }
+    .agent .card-box {
+        width: 90%;
+    }
+
+    .awesome-adds-section .container {
+        flex-direction: column;
+        margin-bottom: 40px;
+    }
+    
+    .awesome-adds-section .reverse-block {
+        flex-direction: column;
+    }
+
+    .add-image-box,
+    .add-text-content {
+        width: 100%;
+        padding: 0;
+        text-align: center;
+    }
+
+    .add-image-box img {
+        height: 300px;
+        margin-bottom: 15px;
+    }
+
+    .add-text-content {
+        order: 1; 
+    }
+
+    .main-footer .footer-top,
+    .main-footer .footer-bottom,
+    .footer-links-grid {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-top {
+        padding-bottom: 30px;
+    }
+    .footer-bottom {
+        padding-top: 30px;
+    }
+
+    .footer-copyright,
+    .footer-links-grid,
+    .footer-col {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .footer-links-grid {
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .footer-col {
+        margin-bottom: 20px;
+    }
+    
+    .newsletter-form {
+        width: 90%;
+    }
+    .newsletter-form input {
+        width: 100%;
+    }
+    
+}
